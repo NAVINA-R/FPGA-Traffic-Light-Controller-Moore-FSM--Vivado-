@@ -19,7 +19,6 @@
 // 
 //////////////////////////////////////////////////////////////////////////////////
 
-`timescale 1ns / 1ps
 
 module traffic_light_controller #(
     parameter SIM_MODE = 1   // ? 1 = simulation, 0 = FPGA
